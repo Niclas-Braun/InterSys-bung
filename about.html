@@ -4,49 +4,165 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>About Me</title>
+    <style>
+      html {
+        background-color: #1e2127;
+      }
+      header nav {
+        display: flex;
+        justify-content: end;
+        gap: 20px;
+        font-size: 1.5em;
+        margin-top: 20px;
+        margin-right: 2rem;
+      }
+      nav a {
+        text-decoration: none;
+        color: white;
+      }
+
+      nav a:hover {
+        color: #e38a44;
+      }
+
+      a.active {
+        color: #e38a44;
+      }
+      .hero {
+        display: grid;
+        grid-template-columns: 1fr 1fr 2fr 1fr 1fr 1fr;
+        grid-template-rows: 1fr;
+        margin-top: 6rem;
+      }
+      .hero-logo {
+        grid-column: 2 / 4;
+        grid-row: 1;
+      }
+      .hero-text {
+        color: white;
+        font-size: 1em;
+        grid-column: 4 / 6;
+        grid-row: 1;
+        margin-top: 2rem;
+      }
+
+      .about-me {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr;
+        margin-top: 9rem;
+        max-height: 80vh;
+      }
+
+      .about-me h2 {
+        grid-column: 2;
+        grid-row: 1;
+        color: white;
+        font-size: 3em;
+      }
+      .underline {
+        grid-column: 2 / 3;
+        grid-row: 1;
+        border-bottom: 2px solid #e38a44;
+      }
+
+      .pic-me {
+        grid-column: 2 / 3;
+        grid-row: 2;
+        margin-top: 1rem;
+        padding-right: 2rem;
+      }
+
+      .about-me-text {
+        grid-column: 4 / 5;
+        grid-row: 2 / 3;
+        color: white;
+        font-size: 1em;
+        margin-top: 2rem;
+        background-color: #4a4c51;
+        padding: 2rem;
+      }
+
+      .footer-nav {
+        gap: 2rem;
+        font-size: 2em;
+        margin-top: 20px;
+      }
+      .game {
+        color: white;
+        font-size: 3em;
+        text-align: center;
+        margin-top: -2rem;
+        margin-bottom: 2rem;
+      }
+
+      footer {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        color: white;
+        padding: 1rem;
+      }
+
+      p {
+        margin: 0;
+      }
+      .footer {
+        margin-top: 1.5rem;
+      }
+    </style>
   </head>
   <header>
     <nav>
       <a href="./index.html">Home</a>
-      <a href="./about.html">About Me</a>
+      <a href="./about.html" class="active">About Me</a>
       <a href="./input.html">Input</a>
       <a href="./overview.html">Overview</a>
       <a href="./imprint.html">Imprint</a>
     </nav>
     <section>
-      <img src="./assets/Logo/Logo.svg" width="700" />
-      <h1>ON THIS SITE YOU CAN READ ABOUT ME AND WHAT IM DOING</h1>
+      <div class="hero">
+        <img class="hero-logo" src="./assets/Logo/Logo.svg" width="600" />
+        <div class="hero-text">
+          <h1>ON THIS SITE YOU CAN READ ABOUT ME AND WHAT IM DOING</h1>
+        </div>
+      </div>
     </section>
   </header>
   <body>
     <section>
-      <h2>WHO AM I</h2>
-      <img src="./assets/Icons/incognito.svg" height="300" />
-      <p>
-        Hey, I'm Niclas. A media informatics student from Germany who also works
-        at a university institute. I like things that sit somewhere between tech
-        and design, which is probably why I built this site instead of just
-        making a playlist. Outside of uni you'll find me at the bouldering gym,
-        falling off the same route for the fifth time, or deep in a video
-        editing timeline at 2 AM. Design and editing are my creative outlets;
-        music and shows are what keep me going while I do them. Everything on
-        this pile is something I'd recommend without hesitation. Enjoy digging
-        through it.
-      </p>
+      <div class="about-me">
+        <h2>WHO AM I ?!</h2>
+        <div class="underline"></div>
+
+        <img class="pic-me" src="./assets/Icons/incognito.svg" height="300" />
+
+        <p class="about-me-text">
+          Hey, I'm Niclas. A media informatics student from Germany who also
+          works at a university institute. I like things that sit somewhere
+          between tech and design, which is probably why I built this site
+          instead of just making a playlist. Outside of uni you'll find me at
+          the bouldering gym, falling off the same route for the fifth time, or
+          deep in a video editing timeline at 2 AM. Design and editing are my
+          creative outlets; music and shows are what keep me going while I do
+          them. Everything on this pile is something I'd recommend without
+          hesitation. Enjoy digging through it.
+        </p>
+      </div>
     </section>
     <section>
-      <p>GAME</p>
+      <p class="game">GAME</p>
     </section>
   </body>
   <footer>
-    <p>Copyrighted 2026</p>
-    <nav>
+    <p class="footer">Copyrighted 2026</p>
+    <nav class="footer-nav">
       <a href="./index.html">Home</a>
       <a href="./about.html">About Me</a>
       <a href="./input.html">Input</a>
       <a href="./overview.html">Overview</a>
       <a href="./imprint.html">Imprint</a>
     </nav>
-    <p>Made by Niclas</p>
+    <p class="footer">Made by Niclas</p>
   </footer>
 </html>
